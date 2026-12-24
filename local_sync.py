@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Bursa Pulse Beta v3.0.5 — Automated Local Sync Bridge.
+Bursa Pulse Beta v3.0.6 — Automated Local Sync Bridge.
 Bypasses Railway shared-IP Yahoo blocks (429/403) using either:
   1) --source yahoo   (Residential IP, pure Python stdlib — ZERO pip install!)
   2) --source moomoo  (Local Moomoo OpenD TCP 127.0.0.1:11111 via `pip install moomoo-api`)
@@ -382,7 +382,7 @@ def run_once(args: argparse.Namespace) -> None:
 
 
 def main() -> None:
-    p = argparse.ArgumentParser(description="Bursa Pulse Beta v3.0.5 Automated Local Sync Bridge")
+    p = argparse.ArgumentParser(description="Bursa Pulse Beta v3.0.6 Automated Local Sync Bridge")
     p.add_argument("--url", required=True, help="Railway app URL (e.g. https://your-app.up.railway.app)")
     p.add_argument("--key", required=True, help="Sync Key from Settings > Local Push Bridge")
     p.add_argument("--source", choices=["yahoo", "moomoo"], default="yahoo")
